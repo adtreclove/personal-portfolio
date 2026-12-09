@@ -12,6 +12,7 @@ import demoShop from "./assets/flutter-demo-shop.gif";
 import pythonLogo from "./assets/python-logo.png";
 import questSystem from "./assets/questsystem.png";
 import dungeonSwitch from "./assets/dungeon-switch.jpg";
+import flutterDoing from "./assets/doing-512.png";
 // import desktopCompanion from "./assets/desktop-companion.png";
 
 export const projects = [
@@ -27,26 +28,40 @@ export const projects = [
     featured: true,
     image: demoShop,
     tags: ["Flutter", "Dart", "REST API"],
-    links: [{ kind: "code", href: "https://github.com/adtreclove/flutter-demo-shop" }],
+    links: [
+      { kind: "code", href: "https://github.com/adtreclove/flutter-demo-shop" },
+    ],
   },
   {
     id: "questSystem",
     image: questSystem,
     tags: ["Unreal Engine", "C++"],
-    links: [{ kind: "code", href: "https://github.com/adtreclove/unreal-quest-system" }],
+    links: [
+      {
+        kind: "code",
+        href: "https://github.com/adtreclove/unreal-quest-system",
+      },
+    ],
   },
   {
     id: "rpg",
     image: dungeonSwitch,
     tags: ["Unreal Engine", "Blueprints"],
-    links: [{ kind: "gameplay", href: "https://www.youtube.com/watch?v=7HvJW-lENZo" }],
+    links: [
+      { kind: "gameplay", href: "https://www.youtube.com/watch?v=7HvJW-lENZo" },
+    ],
   },
   {
     id: "motionDetector",
     image: pythonLogo,
     imageFit: "contain",
     tags: ["Python", "OpenCV", "Kivy"],
-    links: [{ kind: "code", href: "https://github.com/adtreclove/PythonMotionDetection" }],
+    links: [
+      {
+        kind: "code",
+        href: "https://github.com/adtreclove/PythonMotionDetection",
+      },
+    ],
   },
   // Needs a projects.desktopCompanion block in translations.js before enabling:
   // {
@@ -55,4 +70,16 @@ export const projects = [
   //   tags: ["JavaScript", "Electron"],
   //   links: [{ kind: "code", href: "https://github.com/adtreclove/desktop-companion/tree/main" }],
   // },
+  {
+    id: "tododesktop",
+    image: flutterDoing,
+    imageFit: "contain",
+    tags: ["Flutter", "Dart", "Desktop"],
+    links: [
+      {
+        kind: "code",
+        href: "https://github.com/adtreclove/flutter_doing",
+      },
+    ],
+  },
 ];

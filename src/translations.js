@@ -93,6 +93,10 @@ export const translations = {
         title: "Unreal Engine RPG",
         text: "An arcade and dungeon crawler mixed mini game with a random gameplay modification system.",
       },
+      tododesktop: {
+        title: "Flutter Todo Desktop App",
+        text: "A lightweight desktop app for Windows & macOS for tracking to-dos. A small, always on top window with several customizing settings.",
+      },
     },
     contact: {
       title: "Contact",
@@ -210,6 +214,10 @@ export const translations = {
       rpg: {
         title: "Unreal Engine RPG",
         text: "Ein Minispiel-Mix aus Arcade und Dungeon Crawler mit einem System für zufällige Gameplay-Modifikationen.",
+      },
+      tododesktop: {
+        title: "Flutter Todo Desktop App",
+        text: "Eine leichtgewichtige Desktop-App für Windows und macOS zur Verwaltung von Aufgaben. Ein kleines, always-on-top Fenster mit diversen Anpassungsmöglichkeiten.",
       },
     },
     contact: {
