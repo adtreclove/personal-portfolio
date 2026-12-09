@@ -158,7 +158,13 @@ export default function Portfolio() {
 
         {/* Mobile menu */}
         {mobileOpen && (
-          <div className="md:hidden bg-black/95">
+          <div
+            className={`transition-all duration-300 bg-black/100 border-b ${
+              scrolled
+                ? "border-pink-500/20 shadow-lg shadow-pink-500/5"
+                : " border-transparent"
+            } `}
+          >
             <div className="flex flex-col gap-4 px-6 py-6">
               <a href="#about" onClick={() => setMobileOpen(false)}>
                 {t.nav.about}
@@ -187,9 +193,10 @@ export default function Portfolio() {
         {/* Hero */}
         <section className="relative overflow-hidden min-h-[760px] ml-10">
           {/* Spline 3D canvas */}
-          <div
-            ref={splineWrapperRef}
-            className="
+          {!isMobile && (
+            <div
+              ref={splineWrapperRef}
+              className="
                      absolute
                      top-15
                      right-40
@@ -200,15 +207,17 @@ export default function Portfolio() {
                     origin-top-right
 
                  "
-          >
-            <Spline
-              scene={SPLINE_SCENE_URL}
-              style={{
-                width: "100%",
-                height: "100%",
-              }}
-            />
-          </div>
+            >
+              <Spline
+                scene={SPLINE_SCENE_URL}
+                style={{
+                  width: "100%",
+                  height: "100%",
+                }}
+              />
+            </div>
+          )}
+
           <div className="max-w-6xl mx-auto relative z-10 pointer-events-none">
             <div className="pt-50 pb-12 max-w-xl">
               <motion.h1
@@ -231,7 +240,7 @@ export default function Portfolio() {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.5 }}
-                className="mt-6 max-w-xl text-gray-300"
+                className={`${isMobile ? "text-justify mr-10" : ""} mt-6 max-w-xl text-gray-300`}
               >
                 {t.hero.intro}
               </motion.p>
@@ -264,7 +273,10 @@ export default function Portfolio() {
         </section>
 
         {/* About */}
-        <section id="about" className="max-w-6xl mx-auto px-6 py-45">
+        <section
+          id="about"
+          className={`max-w-6xl mx-auto px-6 ${isMobile ? "py-15" : "py-45"}`}
+        >
           {/* About Me Heading + Intro */}
           <div className="text-center max-w-3xl mx-auto">
             <h2 className="text-3xl font-bold">{t.about.title}</h2>
