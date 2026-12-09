@@ -17,32 +17,36 @@ export const translations = {
     },
     hero: {
       greeting: "Hi - My name is",
-      role: "Game & App Developer (Unreal, Unity, Flutter)",
+      role: "Game, Flutter & Fullstack Developer",
       intro:
-        "I build games, cross-platform mobile apps as well as desktop applications. I hold a Bachelor's in Games Programming and currently working professionally with Flutter for Android, iOS and desktop platforms.",
+        "I build everything that's fun to use: games, cross-platform mobile apps as well as desktop applications. I hold a bachelor's degree in Games Programming and currently working professionally with Flutter for Android, iOS and desktop platforms.",
       viewProjects: "View projects",
       getInTouch: "Get in touch",
       available: "Available for full-time roles",
     },
     about: {
       title: "About me",
-      text: "I graduated in October 2024 with a Bachelor's degree in Games Programming where I focused on real-time graphics, gameplay systems, and engine-specific tooling for both Unreal Engine and Unity. I now work professionally building cross-platform mobile apps using Flutter — shipping performant apps to Android and iOS.",
+      text: "I graduated in October 2024 with a bachelor's degree in Games Programming where I focused on real-time graphics, gameplay systems, and engine-specific tooling for both Unreal Engine and Unity. I now work professionally as software engineer, building cross-platform applications using Flutter — shipping performant apps to Android, iOS and desktop platforms. I was able to gain experience in backends written in PHP and Python, as well as working with Supabase.",
       skills: {
         engines: {
           title: "Game Engines",
           text: "Unreal Engine: Materials, Blueprints, C++ gameplay systems. Unity: C#, DOTS, custom editors, physics and gameplay code.",
         },
         languages: {
-          title: "Programming Languages and Frameworks",
-          text: "Dart & Flutter, C#, basic knowledge in C++. Currently improving JavaScript, TypeScript, React, Electron and Web Development skills.",
+          title: "Stack & Languages",
+          text: "Dart & Flutter, C# & .NET MAUI, Python, Supabase, basic knowledge in C++, PHP and SQL.",
         },
         flutter: {
           title: "Flutter (iOS, Android & Desktop)",
-          text: "Responsive UI, platform integrations, Riverpod state management, native plugins, developing new features, native Kotlin and Swift development, Rest API implementation, asynchronous programming.",
+          text: "Responsive UI, platform integrations, Riverpod or BLoC state management, native plugins, developing new features, native Kotlin and Swift development, Rest API implementation, asynchronous programming.",
         },
         tools: {
           title: "Tools",
-          text: "GitLab, Firebase Crashlytics, REST API, App Deployment and Release Management (Google Play Store, Apple App Store), JSON.",
+          text: "Git, GitLab, Firebase Crashlytics, App Deployment and Release Management (Google Play Store, Apple App Store), Claude Code, Postman.",
+        },
+        knowledge: {
+          title: "Knowledge",
+          text: "REST API, FastAPI, JSON, MVVM, OOP, SOLID principles, design patterns, unit testing.",
         },
       },
       quickFacts: {
@@ -50,13 +54,23 @@ export const translations = {
         degree: "🎓 Bachelor's Degree — Games Programming",
         flutter: "📱 Flutter — Android, iOS & Desktop",
         availability: "🌍 Available: Remote / Relocate",
+        strengths: "💪 Fast learner, self-motivation, curiosity, adaptability",
+      },
+      sphere: {
+        hint: "Drag to spin the network · click a card to zoom in",
+        ariaLabel:
+          "Interactive network of my skills and quick facts. Use the left and right arrow keys to rotate it, and Tab and Enter to open a card.",
+        close: "Close",
+        prev: "Previous",
+        next: "Next",
       },
     },
     projects: {
       title: "Selected Projects",
       subtitle: "A selection of recent work — games, apps and prototypes.",
-      viewGameplay: "View Gameplay →",
-      code: "Code →",
+      viewGameplay: "Watch gameplay",
+      code: "View code",
+      featured: "Featured",
       showMore: "See more work",
       showLess: "Show less",
       multiplayer: {
@@ -82,18 +96,23 @@ export const translations = {
     },
     contact: {
       title: "Contact",
-      subtitle:
-        "Interested in working together? Send a message — or email me directly.",
+      subtitle: "Interested in working together? Send an email!",
       cardTitle: "Get in touch",
-      location: "📍 Remote / Relocate",
-      name: "Your name",
-      email: "Email",
-      message: "Message",
-      messagePlaceholder: "Let's build something together",
-      send: "Send",
+      emailLabel: "Email",
+      copyEmail: "Copy email address",
+      copied: "Copied!",
+      locationLabel: "Location",
+      location: "Remote / Relocate",
+      statusLabel: "Status",
+      writeEmail: "Write me an email",
+      downloadCv: "Download CV",
+      socialsTitle: "Find me online",
+      photoPlaceholder: "Photo coming soon",
+      photoAlt: "Portrait of Helena Klöckner",
     },
     footer: {
-      builtWith: "Built with ❤️ using React, Tailwind & Spline.",
+      builtWith:
+        "Built with ❤️ using React, Tailwind & Spline and a little bit of Claude.",
       iconCredit: "Code Icons made by Magnific - Flaticon",
       resume: "Resume",
     },
@@ -113,17 +132,17 @@ export const translations = {
       switchLanguage: "Switch to English",
     },
     hero: {
-      greeting: "Hi – mein Name ist",
-      role: "Game & App Developer (Unreal, Unity, Flutter)",
+      greeting: "Hi - mein Name ist",
+      role: "Game, Flutter & Fullstack Developer",
       intro:
-        "Ich entwickle Spiele, plattformübergreifende Mobile Apps und Desktop-Anwendungen. Ich habe einen Bachelor in Games Programming und arbeite derzeit beruflich mit Flutter für Android, iOS und Desktop-Plattformen.",
+        "Ich entwickle alles, was Spaß macht: Spiele, plattformübergreifende Mobile Apps und Desktop-Anwendungen. Ich habe einen Bachelor in Games Programming und arbeite derzeit beruflich mit Flutter für Android, iOS und Desktop-Plattformen.",
       viewProjects: "Projekte ansehen",
       getInTouch: "Kontakt aufnehmen",
       available: "Offen für Vollzeitstellen",
     },
     about: {
       title: "Über mich",
-      text: "Im Oktober 2024 habe ich meinen Bachelor in Games Programming abgeschlossen. Mein Schwerpunkt lag auf Echtzeitgrafik, Gameplay-Systemen und engine-spezifischem Tooling für Unreal Engine und Unity. Heute entwickle ich beruflich plattformübergreifende Mobile Apps mit Flutter – und bringe performante Apps auf Android und iOS.",
+      text: "Im Oktober 2024 habe ich meinen Bachelor in Games Programming abgeschlossen. Mein Schwerpunkt lag auf Echtzeitgrafik, Gameplay-Systemen und engine-spezifischem Tooling für Unreal Engine und Unity. Heute arbeite ich als Softwareentwicklerin und entwickle plattformübergreifende Apps mit Flutter - und bringe performante Apps auf Android, iOS und Desktop. Außerdem konnte ich bereits berufliche Erfahrung in Backends (PHP & Python) sammeln.",
       skills: {
         engines: {
           title: "Game Engines",
@@ -131,15 +150,19 @@ export const translations = {
         },
         languages: {
           title: "Programmiersprachen und Frameworks",
-          text: "Dart & Flutter, C#, Grundkenntnisse in C++. Aktuell baue ich meine Kenntnisse in JavaScript, TypeScript, React, Electron und Webentwicklung aus.",
+          text: "Dart & Flutter, C# & .NET MAUI, Python, Supabase, Grundkenntnisse in C++, PHP und SQL.",
         },
         flutter: {
           title: "Flutter (iOS, Android & Desktop)",
-          text: "Responsive UI, Plattformintegrationen, State Management mit Riverpod, native Plugins, Entwicklung neuer Features, native Kotlin- und Swift-Entwicklung, REST-API-Anbindung, asynchrone Programmierung.",
+          text: "Responsive UI, Plattformintegrationen, State Management mit Riverpod oder BLoC, native Plugins, Entwicklung neuer Features, native Kotlin- und Swift-Entwicklung, REST-API-Anbindung, asynchrone Programmierung.",
         },
         tools: {
           title: "Tools",
-          text: "GitLab, Firebase Crashlytics, REST API, App-Deployment und Release-Management (Google Play Store, Apple App Store), JSON.",
+          text: "Git, GitLab, Firebase Crashlytics, App-Deployment und Release-Management (Google Play Store, Apple App Store), Claude Code, Postman.",
+        },
+        knowledge: {
+          title: "Kenntnisse",
+          text: "REST-API, FastAPI, JSON, MVVM, OOP, SOLID-Prinzipien, Design Patterns, Unit Testing.",
         },
       },
       quickFacts: {
@@ -147,14 +170,25 @@ export const translations = {
         degree: "🎓 Bachelor-Abschluss — Games Programming",
         flutter: "📱 Flutter — Android, iOS & Desktop",
         availability: "🌍 Verfügbar: Remote / Umzug möglich",
+        strengths:
+          "💪 Schneller Lerner, Selbstmotivation, Neugier, Anpassungsfähigkeit",
+      },
+      sphere: {
+        hint: "Ziehen, um das Netzwerk zu drehen · Karte anklicken zum Heranzoomen",
+        ariaLabel:
+          "Interaktives Netzwerk mit meinen Skills und Eckdaten. Mit den Pfeiltasten links und rechts lässt es sich drehen, mit Tab und Enter öffnet man eine Karte.",
+        close: "Schließen",
+        prev: "Zurück",
+        next: "Weiter",
       },
     },
     projects: {
       title: "Ausgewählte Projekte",
       subtitle:
-        "Eine Auswahl aktueller Arbeiten – Spiele, Apps und Prototypen.",
-      viewGameplay: "Gameplay ansehen →",
-      code: "Code →",
+        "Eine Auswahl aktueller Arbeiten - Spiele, Apps und Prototypen.",
+      viewGameplay: "Gameplay ansehen",
+      code: "Code ansehen",
+      featured: "Highlight",
       showMore: "Mehr Projekte ansehen",
       showLess: "Weniger anzeigen",
       multiplayer: {
@@ -181,17 +215,23 @@ export const translations = {
     contact: {
       title: "Kontakt",
       subtitle:
-        "Interesse an einer Zusammenarbeit? Senden Sie mir eine Nachricht – oder schreiben Sie mir direkt eine E-Mail.",
+        "Interesse an einer Zusammenarbeit? Schreiben Sie mir eine E-Mail!",
       cardTitle: "Kontakt aufnehmen",
-      location: "📍 Remote / Umzug möglich",
-      name: "Ihr Name",
-      email: "E-Mail",
-      message: "Nachricht",
-      messagePlaceholder: "Lassen Sie uns gemeinsam etwas entwickeln",
-      send: "Senden",
+      emailLabel: "E-Mail",
+      copyEmail: "E-Mail-Adresse kopieren",
+      copied: "Kopiert!",
+      locationLabel: "Standort",
+      location: "Remote / Umzug möglich",
+      statusLabel: "Status",
+      writeEmail: "E-Mail schreiben",
+      downloadCv: "Lebenslauf herunterladen",
+      socialsTitle: "Online",
+      photoPlaceholder: "Foto folgt",
+      photoAlt: "Porträt von Helena Klöckner",
     },
     footer: {
-      builtWith: "Entwickelt mit ❤️ und React, Tailwind & Spline.",
+      builtWith:
+        "Entwickelt mit ❤️ und React, Tailwind & Spline und ein kleines bisschen Claude.",
       iconCredit: "Code-Icons erstellt von Magnific - Flaticon",
       resume: "Lebenslauf",
     },
