@@ -13,23 +13,55 @@ import pythonLogo from "./assets/python-logo.png";
 import questSystem from "./assets/questsystem.png";
 import dungeonSwitch from "./assets/dungeon-switch.jpg";
 import flutterDoing from "./assets/doing-512.png";
+import sympli from "./assets/sympli.png";
 // import desktopCompanion from "./assets/desktop-companion.png";
 
 export const projects = [
   {
-    id: "multiplayer",
+    id: "demoShop",
+    featured: false,
+    image: demoShop,
+    tags: ["Flutter", "Dart", "REST API"],
+    links: [
+      { kind: "code", href: "https://github.com/adtreclove/flutter-demo-shop" },
+    ],
+  },
+  {
+    id: "sympli",
     featured: true,
+    image: sympli,
+    imageFit: "contain",
+    tags: ["Flutter", "Dart", "REST API", "Supabase", "Web"],
+    links: [{ kind: "code", href: "https://github.com/adtreclove/sympli" }],
+  },
+  {
+    id: "multiplayer",
     image: spacedOut,
     tags: ["Unreal Engine", "Blueprints", "Networking"],
     links: [{ kind: "gameplay", href: "https://youtu.be/M5h6SHcGoTM" }],
   },
   {
-    id: "demoShop",
-    featured: true,
-    image: demoShop,
-    tags: ["Flutter", "Dart", "REST API"],
+    id: "motionDetector",
+    image: pythonLogo,
+    imageFit: "contain",
+    tags: ["Python", "OpenCV", "Kivy"],
     links: [
-      { kind: "code", href: "https://github.com/adtreclove/flutter-demo-shop" },
+      {
+        kind: "code",
+        href: "https://github.com/adtreclove/PythonMotionDetection",
+      },
+    ],
+  },
+  {
+    id: "tododesktop",
+    image: flutterDoing,
+    imageFit: "contain",
+    tags: ["Flutter", "Dart", "Desktop"],
+    links: [
+      {
+        kind: "code",
+        href: "https://github.com/adtreclove/flutter_doing",
+      },
     ],
   },
   {
@@ -51,18 +83,7 @@ export const projects = [
       { kind: "gameplay", href: "https://www.youtube.com/watch?v=7HvJW-lENZo" },
     ],
   },
-  {
-    id: "motionDetector",
-    image: pythonLogo,
-    imageFit: "contain",
-    tags: ["Python", "OpenCV", "Kivy"],
-    links: [
-      {
-        kind: "code",
-        href: "https://github.com/adtreclove/PythonMotionDetection",
-      },
-    ],
-  },
+
   // Needs a projects.desktopCompanion block in translations.js before enabling:
   // {
   //   id: "desktopCompanion",
@@ -70,16 +91,4 @@ export const projects = [
   //   tags: ["JavaScript", "Electron"],
   //   links: [{ kind: "code", href: "https://github.com/adtreclove/desktop-companion/tree/main" }],
   // },
-  {
-    id: "tododesktop",
-    image: flutterDoing,
-    imageFit: "contain",
-    tags: ["Flutter", "Dart", "Desktop"],
-    links: [
-      {
-        kind: "code",
-        href: "https://github.com/adtreclove/flutter_doing",
-      },
-    ],
-  },
 ];

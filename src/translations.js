@@ -97,6 +97,10 @@ export const translations = {
         title: "Flutter Todo Desktop App",
         text: "A lightweight desktop app for Windows & macOS for tracking to-dos. A small, always on top window with several customizing settings.",
       },
+      sympli: {
+        title: "Sympli",
+        text: "A Flutter web app for tracking health symptoms to help users identify patterns and triggers. It uses Supabase for authentication and data storage. It is responsive and can be used on desktop, tablet and smartphone.",
+      },
     },
     contact: {
       title: "Contact",
@@ -218,6 +222,10 @@ export const translations = {
       tododesktop: {
         title: "Flutter Todo Desktop App",
         text: "Eine leichtgewichtige Desktop-App für Windows und macOS zur Verwaltung von Aufgaben. Ein kleines, always-on-top Fenster mit diversen Anpassungsmöglichkeiten.",
+      },
+      sympli: {
+        title: "Sympli",
+        text: "Eine Flutter Web App zum Tracken von Symptomen, die Nutzern hilft, Muster und Auslöser zu identifizieren. Verwendet Supabase für Authentifizierung und Datenspeicherung. Ist responsive und kann auf Desktop, Tablet und Smartphone genutzt werden.",
       },
     },
     contact: {
