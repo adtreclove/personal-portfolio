@@ -1,12 +1,11 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
+import profilePhoto from "./assets/profile.jpg";
 
 // Contact card with a portrait slot, contact details and socials.
-// To use a real photo: put it in src/assets, import it here and set
-// PROFILE_IMAGE to the import, e.g.
-//   import profilePhoto from "./assets/profile.jpg";
-//   const PROFILE_IMAGE = profilePhoto;
-const PROFILE_IMAGE = "dist/assets/IMG_9513.jpg";
+// To change the photo, replace src/assets/profile.jpg (portrait, ~4:5).
+// Set PROFILE_IMAGE to null to show the placeholder instead.
+const PROFILE_IMAGE = profilePhoto;
 
 const EMAIL = "helenakloeckner1@gmail.com";
 
