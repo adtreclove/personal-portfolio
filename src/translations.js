@@ -4,7 +4,7 @@ export const translations = {
   en: {
     cv: {
       // File in /public and the name it gets when downloaded.
-      file: "CV Helena Klöckner (English).pdf",
+      file: "(EN) Helena Klöckner - CV 2026-12-15.pdf",
       downloadName: "CV_Helena_Kloeckner_EN.pdf",
     },
     nav: {
@@ -128,7 +128,7 @@ export const translations = {
 
   de: {
     cv: {
-      file: "CV_Helena_Kloeckner.pdf",
+      file: "Helena Klöckner - Lebenslauf.pdf",
       downloadName: "CV_Helena_Kloeckner.pdf",
     },
     nav: {
